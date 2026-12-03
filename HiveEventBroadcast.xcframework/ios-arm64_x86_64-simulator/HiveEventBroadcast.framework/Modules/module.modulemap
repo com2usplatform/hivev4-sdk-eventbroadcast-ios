@@ -1,0 +1,3 @@
+framework module HiveEventBroadcast {
+  header "HiveEventBroadcast-Swift.h"
+}
